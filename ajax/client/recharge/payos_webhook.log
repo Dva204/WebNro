@@ -1,0 +1,181 @@
+[2026-02-16 10:00:53] ========== PayOS Webhook Received ==========
+[2026-02-16 10:00:53] Raw webhook data received (length: 529)
+[2026-02-16 10:00:53] Webhook data parsed successfully
+[2026-02-16 10:00:53] ❌ Invalid webhook signature!
+[2026-02-16 10:00:53] Webhook data: {"code":"00","desc":"success","data":{"orderCode":123,"amount":3000,"description":"VQRIO123","accountNumber":"12345678","reference":"TF230204212323","transactionDateTime":"2023-02-04 18:25:00","paymentLinkId":"124c33293c43417ab7879e14c8d9eb18","code":"00","desc":"Th\u00e0nh c\u00f4ng","counterAccountBankId":"","counterAccountBankName":"","counterAccountName":"","counterAccountNumber":"","virtualAccountName":"","virtualAccountNumber":"","currency":"VND"},"signature":"e1c10089b74a3da701f9d6fafac275fb7dc660381d51c4acee62e8ec58b70794"}
+[2026-02-16 10:00:53] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:00:53] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:00:53] ========== PayOS Webhook Received ==========
+[2026-02-16 10:00:53] Raw webhook data received (length: 529)
+[2026-02-16 10:00:53] Webhook data parsed successfully
+[2026-02-16 10:00:53] ❌ Invalid webhook signature!
+[2026-02-16 10:00:53] Webhook data: {"code":"00","desc":"success","data":{"orderCode":123,"amount":3000,"description":"VQRIO123","accountNumber":"12345678","reference":"TF230204212323","transactionDateTime":"2023-02-04 18:25:00","paymentLinkId":"124c33293c43417ab7879e14c8d9eb18","code":"00","desc":"Th\u00e0nh c\u00f4ng","counterAccountBankId":"","counterAccountBankName":"","counterAccountName":"","counterAccountNumber":"","virtualAccountName":"","virtualAccountNumber":"","currency":"VND"},"signature":"e1c10089b74a3da701f9d6fafac275fb7dc660381d51c4acee62e8ec58b70794"}
+[2026-02-16 10:00:53] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:00:53] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:00:54] ========== PayOS Webhook Received ==========
+[2026-02-16 10:00:54] Raw webhook data received (length: 529)
+[2026-02-16 10:00:54] Webhook data parsed successfully
+[2026-02-16 10:00:54] ❌ Invalid webhook signature!
+[2026-02-16 10:00:54] Webhook data: {"code":"00","desc":"success","data":{"orderCode":123,"amount":3000,"description":"VQRIO123","accountNumber":"12345678","reference":"TF230204212323","transactionDateTime":"2023-02-04 18:25:00","paymentLinkId":"124c33293c43417ab7879e14c8d9eb18","code":"00","desc":"Th\u00e0nh c\u00f4ng","counterAccountBankId":"","counterAccountBankName":"","counterAccountName":"","counterAccountNumber":"","virtualAccountName":"","virtualAccountNumber":"","currency":"VND"},"signature":"e1c10089b74a3da701f9d6fafac275fb7dc660381d51c4acee62e8ec58b70794"}
+[2026-02-16 10:00:54] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:00:54] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:03:19] ========== PayOS Webhook Received ==========
+[2026-02-16 10:03:19] Raw webhook data received (length: 583)
+[2026-02-16 10:03:19] Webhook data parsed successfully
+[2026-02-16 10:03:19] ❌ Invalid webhook signature!
+[2026-02-16 10:03:19] Webhook data: {"code":"00","desc":"success","success":true,"data":{"accountNumber":"64474997799","amount":10000,"description":"1771232562","reference":"FT26049360685106","transactionDateTime":"2026-02-16 16:03:17","virtualAccountNumber":"","counterAccountBankId":"97042292","counterAccountBankName":"","counterAccountName":null,"counterAccountNumber":"MBWFC88D2F35B8C3998","virtualAccountName":"","currency":"VND","orderCode":1771232562,"paymentLinkId":"39bb86b030e14cda9381215e0941d2fa","code":"00","desc":"success"},"signature":"e9989d2fbeae2e9ef2ef240394a9a255ff52545ded14ae4c9cfbe7c7cda2aba2"}
+[2026-02-16 10:03:19] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:03:19] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:07:14] ========== PayOS Webhook Received ==========
+[2026-02-16 10:07:14] Raw webhook data received (length: 2)
+[2026-02-16 10:07:14] Invalid JSON data: Syntax error
+[2026-02-16 10:07:14] ❌ Webhook processing failed: Invalid JSON data
+[2026-02-16 10:07:14] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:09:10] ========== PayOS Webhook Received ==========
+[2026-02-16 10:09:10] Raw webhook data received (length: 194)
+[2026-02-16 10:09:10] Webhook data parsed successfully
+[2026-02-16 10:09:10] ❌ Invalid webhook signature!
+[2026-02-16 10:09:10] Webhook data: {"data":{"orderCode":1771232030,"amount":10000,"amountPaid":10000,"status":"PAID","description":"1771232030","transactionDateTime":1708088029,"reference":"TEST123"},"signature":"test_signature"}
+[2026-02-16 10:09:10] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:09:10] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:26:48] ========== PayOS Webhook Received ==========
+[2026-02-16 10:26:48] Raw webhook data received (length: 583)
+[2026-02-16 10:26:48] Webhook data parsed successfully
+[2026-02-16 10:26:48] ❌ Invalid webhook signature!
+[2026-02-16 10:26:48] Webhook data: {"code":"00","desc":"success","success":true,"data":{"accountNumber":"64474997799","amount":10000,"description":"1771233990","reference":"FT26049109998541","transactionDateTime":"2026-02-16 16:26:48","virtualAccountNumber":"","counterAccountBankId":"97042292","counterAccountBankName":"","counterAccountName":null,"counterAccountNumber":"MBWFC88D2F35B8C3998","virtualAccountName":"","currency":"VND","orderCode":1771233990,"paymentLinkId":"08d6745ec7dc4200b654e363aa852ae4","code":"00","desc":"success"},"signature":"35d5076044b04e20445096f07ef1b146e2aa912407072a2595f0f9c7a4510517"}
+[2026-02-16 10:26:48] ❌ Webhook processing failed: Invalid webhook signature
+[2026-02-16 10:26:48] ========== PayOS Webhook Finished ==========
+
+[2026-02-16 10:39:27] ========== PayOS Webhook Received ==========
+[2026-02-16 10:39:27] Raw webhook data received (length: 583)
+[2026-02-16 10:39:27] Webhook data parsed successfully
+[2026-02-16 10:39:27] ✅ Webhook signature verified
+[2026-02-16 10:39:27] Processing order code: 1771234747
+[2026-02-16 10:39:27] Status: PENDING
+[2026-02-16 10:39:27] Amount: 10000
+[2026-02-16 10:39:27] Amount Paid: 10000
+[2026-02-16 10:39:27] Reference: FT26049195061850
+[2026-02-16 10:39:27] ⚠️  Payment not completed yet (status: PENDING), skipping processing
+[2026-02-16 10:43:42] ========== PayOS Webhook Received ==========
+[2026-02-16 10:43:42] Raw webhook data received (length: 583)
+[2026-02-16 10:43:42] Webhook data parsed successfully
+[2026-02-16 10:43:42] ✅ Webhook signature verified
+[2026-02-16 10:43:42] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 10:43:42] Processing order code: 1771235005
+[2026-02-16 10:43:42] Status determined: SUCCESS
+[2026-02-16 10:43:42] Amount: 10000
+[2026-02-16 10:43:42] Amount Paid: 10000
+[2026-02-16 10:43:42] Reference: FT26049643086578
+[2026-02-16 10:43:42] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 10:43:42] Transaction found with pattern: %1771235005%
+[2026-02-16 10:43:42] Found transaction ID: 43, Request ID: BANK_1771235005
+[2026-02-16 10:43:42] Found user:  (ID: 1)
+[2026-02-16 10:43:42] Final amount: 10000
+[2026-02-16 10:43:42] Bonus: 0 (0%)
+[2026-02-16 10:43:42] Total with bonus: 10000
+[2026-02-16 10:43:42] ✓ Updated topup_bank
+[2026-02-16 10:43:42] ✓ Updated trans_log_bank
+[2026-02-16 10:43:42] ✓ Updated trans_log
+[2026-02-16 10:43:42] ✓ Updated account balance
+[2026-02-16 10:43:42] ✓ Updated player.tong_nap
+[2026-02-16 10:43:42] ✅ Payment processed successfully!
+[2026-02-16 10:43:42] User VND balance: 3,995,000
+[2026-02-16 10:43:42] User total recharge: 5,810,000
+[2026-02-16 10:44:43] ========== PayOS Webhook Received ==========
+[2026-02-16 10:44:43] Raw webhook data received (length: 583)
+[2026-02-16 10:44:43] Webhook data parsed successfully
+[2026-02-16 10:44:43] ✅ Webhook signature verified
+[2026-02-16 10:44:43] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 10:44:43] Processing order code: 1771235005
+[2026-02-16 10:44:43] Status determined: SUCCESS
+[2026-02-16 10:44:43] Amount: 10000
+[2026-02-16 10:44:43] Amount Paid: 10000
+[2026-02-16 10:44:43] Reference: FT26049643086578
+[2026-02-16 10:44:43] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 10:44:43] Transaction found with pattern: %1771235005%
+[2026-02-16 10:44:43] Found transaction ID: 43, Request ID: BANK_1771235005
+[2026-02-16 10:44:43] ⚠️  Transaction already processed (status=1), skipping
+[2026-02-16 10:48:29] ========== PayOS Webhook Received ==========
+[2026-02-16 10:48:29] Raw webhook data received (length: 583)
+[2026-02-16 10:48:29] Webhook data parsed successfully
+[2026-02-16 10:48:29] ✅ Webhook signature verified
+[2026-02-16 10:48:29] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 10:48:29] Processing order code: 1771235284
+[2026-02-16 10:48:29] Status determined: SUCCESS
+[2026-02-16 10:48:29] Amount: 10000
+[2026-02-16 10:48:29] Amount Paid: 10000
+[2026-02-16 10:48:29] Reference: FT26049800550171
+[2026-02-16 10:48:29] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 10:48:29] Transaction found with pattern: %1771235284%
+[2026-02-16 10:48:29] Found transaction ID: 44, Request ID: BANK_1771235284
+[2026-02-16 10:48:29] Found user:  (ID: 1)
+[2026-02-16 10:48:29] Final amount: 10000
+[2026-02-16 10:48:29] Bonus: 0 (0%)
+[2026-02-16 10:48:29] Total with bonus: 10000
+[2026-02-16 10:48:29] ✓ Updated topup_bank
+[2026-02-16 10:48:29] ✓ Updated trans_log_bank
+[2026-02-16 10:48:29] ✓ Updated trans_log
+[2026-02-16 10:48:29] ✓ Updated account balance
+[2026-02-16 10:48:29] ✓ Updated player.tong_nap
+[2026-02-16 10:48:29] ✅ Payment processed successfully!
+[2026-02-16 10:48:29] User VND balance: 4,005,000
+[2026-02-16 10:48:29] User total recharge: 5,820,000
+[2026-02-16 10:49:29] ========== PayOS Webhook Received ==========
+[2026-02-16 10:49:29] Raw webhook data received (length: 583)
+[2026-02-16 10:49:29] Webhook data parsed successfully
+[2026-02-16 10:49:29] ✅ Webhook signature verified
+[2026-02-16 10:49:29] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 10:49:29] Processing order code: 1771235284
+[2026-02-16 10:49:29] Status determined: SUCCESS
+[2026-02-16 10:49:29] Amount: 10000
+[2026-02-16 10:49:29] Amount Paid: 10000
+[2026-02-16 10:49:29] Reference: FT26049800550171
+[2026-02-16 10:49:29] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 10:49:29] Transaction found with pattern: %1771235284%
+[2026-02-16 10:49:29] Found transaction ID: 44, Request ID: BANK_1771235284
+[2026-02-16 10:49:29] ⚠️  Transaction already processed (status=1), skipping
+[2026-02-16 11:10:06] ========== PayOS Webhook Received ==========
+[2026-02-16 11:10:06] Raw webhook data received (length: 583)
+[2026-02-16 11:10:06] Webhook data parsed successfully
+[2026-02-16 11:10:06] ✅ Webhook signature verified
+[2026-02-16 11:10:06] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 11:10:06] Processing order code: 1771236562
+[2026-02-16 11:10:06] Status determined: SUCCESS
+[2026-02-16 11:10:06] Amount: 10000
+[2026-02-16 11:10:06] Amount Paid: 10000
+[2026-02-16 11:10:06] Reference: FT26049231658506
+[2026-02-16 11:10:06] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 11:10:06] Transaction found with pattern: %1771236562%
+[2026-02-16 11:10:06] Found transaction ID: 45, Request ID: BANK_1771236562
+[2026-02-16 11:10:06] Found user:  (ID: 8)
+[2026-02-16 11:10:06] Final amount: 10000
+[2026-02-16 11:10:06] Bonus: 0 (0%)
+[2026-02-16 11:10:06] Total with bonus: 10000
+[2026-02-16 11:10:06] ✓ Updated topup_bank
+[2026-02-16 11:10:06] ✓ Updated trans_log_bank
+[2026-02-16 11:10:06] ✓ Updated trans_log
+[2026-02-16 11:10:06] ✓ Updated account balance
+[2026-02-16 11:10:06] ✓ Updated player.tong_nap
+[2026-02-16 11:10:06] ✅ Payment processed successfully!
+[2026-02-16 11:10:06] User VND balance: 210,000
+[2026-02-16 11:10:06] User total recharge: 210,000
+[2026-02-16 11:11:07] ========== PayOS Webhook Received ==========
+[2026-02-16 11:11:07] Raw webhook data received (length: 583)
+[2026-02-16 11:11:07] Webhook data parsed successfully
+[2026-02-16 11:11:07] ✅ Webhook signature verified
+[2026-02-16 11:11:07] Payment status: SUCCESS (code=00, desc=success)
+[2026-02-16 11:11:07] Processing order code: 1771236562
+[2026-02-16 11:11:07] Status determined: SUCCESS
+[2026-02-16 11:11:07] Amount: 10000
+[2026-02-16 11:11:07] Amount Paid: 10000
+[2026-02-16 11:11:07] Reference: FT26049231658506
+[2026-02-16 11:11:07] ✅ Payment is successful, proceeding with processing...
+[2026-02-16 11:11:07] Transaction found with pattern: %1771236562%
+[2026-02-16 11:11:07] Found transaction ID: 45, Request ID: BANK_1771236562
+[2026-02-16 11:11:07] ⚠️  Transaction already processed (status=1), skipping
